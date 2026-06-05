@@ -16,10 +16,10 @@
 
 本系統的核心迴圈不允許任何環節出錯：
 1. **觸發**：使用者透過 Telegram 發送需求給 OpenClaw（例如：「幫我建立一個簡單的 JS 程式」）。
-2. **分析與派發**：OpenClaw 使用 Gemma:e4b 分析後，將任務準備好。
+2. **分析與排程**：OpenClaw 使用 Gemma:e4b 分析後，將任務準備好，並寫入 `workspace/inbox/TASK.md` 任務看板。
 3. **主動啟動**：OpenClaw **主動喚醒/啟動** AgyCLI 程式。
-4. **視窗執行**：AgyCLI 彈出終端機視窗，開始執行被交付的 Prompts 與任務。
-5. **交接與通知**：AgyCLI 執行完畢，保存產出，並主動發出通知告訴 OpenClaw 任務已完成。
+4. **疊加執行**：AgyCLI 彈出終端機視窗，在 `workspace/projects/current/` 中開始執行被交付的 Prompts 與任務。
+5. **打卡交接**：AgyCLI 執行完畢後，去 `TASK.md` 將任務打勾 `[x]`，保存產出，並主動發出通知告訴 OpenClaw 任務已完成。
 6. **回報**：OpenClaw 接到通知，讀取結果，並回傳 Telegram 訊息給使用者。
 
 ## 重要環境原則
