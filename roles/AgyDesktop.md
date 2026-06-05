@@ -44,7 +44,8 @@
 1. AGENTS.md                  — 團隊角色與分工、最高指導原則
 2. roles/AgyDesktop.md        — 你的角色定義與限制
 3. SOUL.md                    — OpenClaw 行為鐵律
-4. workspace/inbox/TASK.md    — 目前待辦事項與看板狀態
+4. workspace/shared/HANDOFF.md  — 上次對話停點與交接紀錄
+5. workspace/inbox/TASK.md    — 目前待辦事項與看板狀態
 5. docs/ADR.md                — 架構決策紀錄 (若存在)
 6. docs/PROJECT_STRUCTURE.md  — 目錄地圖 (若存在)
 7. docs/GUIDELINES.md         — 開發指南 (若存在)
@@ -97,6 +98,7 @@
 先執行「靜態清單核對」，再執行「動態發現核對」：
 
 ▌靜態清單（每次必查，回報每項是否需要更新）：
+- workspace/shared/HANDOFF.md — 總結本次進度、系統現狀與下次起點
 - workspace/inbox/TASK.md — 完成項目打 ✅、新增待辦
 - docs/CHANGELOG.md — 有功能/修復才記錄
 
