@@ -29,3 +29,10 @@
 - **Context**: 當呼叫 `stop_agy.sh` 時，AppleScript 直接關閉 Terminal 會因為 CLI 程序正在運行而彈出警告視窗卡住，若模擬按鍵又容易受視窗焦點影響而失敗。
 - **Decision**: 放棄 AppleScript 模擬 `Ctrl+D` 或 `Ctrl+C` 的作法，改為先使用 Bash `do shell script "pkill -f 'agy cli'"` 強制拔管終止程序，再關閉視窗。
 - **Consequences**: 實現 100% 無痛、無干擾的遠端下班關機機制。
+
+## ADR 005: 引入交接檔與一鍵啟動輔助腳本
+- **Date**: 2026-06-05
+- **Status**: Accepted
+- **Context**: 對話重啟時 AI 容易喪失前次工作脈絡；且重啟電腦後需手動開啟多個背景服務，較為繁瑣。舊版專案已有解決方案。
+- **Decision**: 從舊版專案移植 `workspace/shared/HANDOFF.md` 機制，整合至 AgyDesktop 的對話生命週期協定中；並建立 `infra/start_hub.sh` 一鍵啟動 Ollama 與 OpenClaw Gateway。
+- **Consequences**: 大幅降低人為維護成本，實現無縫接軌的跨對話開發體驗。

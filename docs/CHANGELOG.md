@@ -10,6 +10,9 @@
 - 新增 `workspace/inbox/TASK.md` 任務看板佇列系統與任務自動打勾機制。
 - 新增 `workspace/projects/current/` 專案疊加開發資料夾。
 - 新增對話生命週期管理協定 (Startup / End-of-Session) 於 `AgyDesktop.md` 附錄。
+- 移植 `workspace/shared/HANDOFF.md` 交接機制，確保跨日對話進度不遺失。
+- 新增 `infra/start_hub.sh` 提供基礎服務 (Ollama, OpenClaw) 一鍵啟動。
+- 新增 `docs/legacy_reference/` 資料夾，備份舊版 Agent_Workspace 的參考檔案。
 
 ### Changed
 - 將原本散落在根目錄的課程講義與手冊（如 `01_學生講義.md`）全部移動至 `docs/` 資料夾。
