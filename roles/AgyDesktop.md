@@ -101,7 +101,8 @@
 - docs/CHANGELOG.md — 有功能/修復才記錄
 
 ▌動態發現（根據本次對話內容判斷，涉及哪些就更新哪些）：
-- 新增/刪除/搬移 檔案或目錄 → docs/PROJECT_STRUCTURE.md
+- 新增/刪除/搬移 檔案或目錄 → docs/PROJECT_STRUCTURE.md 與 README.md
+- 系統核心工作流 (Execution Loop) 或角色職責變動 → AGENTS.md 與 roles/*.md
 - 架構決策變動 → docs/ADR.md
 - 新的程式設計標準 → docs/GUIDELINES.md
 - OpenClaw 倫理邊界變動 → SOUL.md
